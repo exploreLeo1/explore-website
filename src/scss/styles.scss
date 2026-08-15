@@ -1,0 +1,259 @@
+// Import all of Bootstrap’s CSS
+@import "bootstrap/scss/bootstrap";
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap");
+
+body {
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+header {
+  background: linear-gradient(to bottom,navy,#060633);
+  color: #f0f0f0;
+  padding: 2rem 1.5rem;
+}
+
+#site-header {
+  border-bottom: 4px solid cornflowerblue;
+}
+
+#nav-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.hamburger {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  cursor: pointer;
+  z-index: 10;
+}
+.hamburger span {
+ display: block;
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+#nav-toggle:checked ~ .hamburger span:nth-child(1) {
+  transform: translateY(8.5px) rotate(45deg);
+}
+#nav-toggle:checked ~ .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+#nav-toggle:checked ~ .hamburger span:nth-child(3) {
+  transform: translateY(-8.5px) rotate(-45deg);
+}
+#primary-nav {
+  max-height: 0;
+  overflow: hidden;
+  background-color: #0a0a4d;
+  transition: max-height 0.3s ease;
+}
+
+/* When the checkbox is checked, reveal the nav by giving it enough
+   max-height to show its content. Animating max-height (rather than
+   display:none/block) is what makes the open/close feel smooth. */
+#nav-toggle:checked ~ #primary-nav {
+  max-height: 300px;
+}
+
+#primary-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+#primary-nav ul li {
+  text-align: center;
+}
+
+#primary-nav ul li a {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#primary-nav ul li:first-child a {
+  border-top: none;
+}
+
+/* media queries for mobile screens */
+@media screen and (min-width: 600px) {
+}
+@media screen and (min-width:900px) {
+  .hamburger{
+    display: none;
+
+
+  }
+  
+
+}
+#primary-nav {
+    max-height: none;     /* undo the mobile collapse */
+    overflow: visible;
+    background-color: transparent;
+  }
+
+  #primary-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  #primary-nav ul li a {
+    display: inline;
+    padding: 0;
+    border-top: none;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+  }
+
+  header {
+    padding: 2rem 4rem;
+  }
+
+  /* ---- Product cards: 3-per-row, like the original desktop layout ---- */
+  .product-card {
+    width: 30%;
+    margin: 0 1.66% 2rem 1.66%;
+  }
+
+  .featured-products {
+    display: flex;
+    padding: 3rem 4rem;
+  }
+
+  .hero {
+    padding: 4rem 4rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  /* ---- Sidebar + product listing side by side again ---- */
+  .layout-wrapper {
+    padding: 0 4rem 2rem 4rem;
+  }
+
+  .layout-wrapper::after {
+    content: "";
+    display: block;
+    clear: both;
+  }
+
+  aside.sidebar {
+    float: left;
+    width: 22%;
+    margin: 0 3% 0 0;
+  }
+
+  section.product-listing {
+
+    display: flex;
+    width: 75%;
+  }
+
+  /* ---- Footer columns side by side again ---- */
+  footer {
+    padding: 2.5rem 4rem;
+  }
+
+  footer .footer-column {
+    display: inline-block;
+    vertical-align: top;
+    width: 22%;
+    margin: 0 3% 0 0;
+  }
+
+  footer .footer-copy {
+    width: 16%;
+  }
+  /* ==========================
+   SOCIAL MEDIA SECTION
+========================== */
+
+.social-media{
+    text-align:center;
+    padding:20px 20px;
+    background:#f8f9fa;
+}
+
+.social-media h2{
+    margin-bottom:10px;
+}
+
+.social-media p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+.social-icons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.social-icons a{
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    transform:translateY(-8px) scale(1.1);
+}
+
+.facebook{
+    background:#1877F2;
+}
+
+.instagram{
+    background:#E4405F;
+}
+
+.twitter{
+    background:#000;
+}
+
+.youtube{
+    background:#FF0000;
+}
+
+.linkedin{
+    background:#0A66C2;
+}
+
+.tiktok{
+    background:#111;
+}

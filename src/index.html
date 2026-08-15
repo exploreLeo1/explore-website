@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="CSS/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>ONLINE SHOPPING</title>
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <!-- HEADER & NAVBAR -->
+    <header id="site-header">
+      <nav class="navbar navbar-expand-lg bg-body-secondary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">E-Shop</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Categories</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Product Detail</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Add to Cart</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero text-center py-5 bg-light mb-4">
+      <div class="container">
+        <h1>Summer Sale — Up to 50% Off</h1>
+        <p class="lead">Shop the latest arrivals before they're gone.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 1: FEATURED PRODUCTS -->
+    <section class="container text-center my-5">
+      <h2 class="mb-4">Featured Products</h2>
+      <div class="row g-4">
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 p-3 ">
+            <img
+              src="images/nike.jpg"
+              alt="Nike Shoes"
+              class="img-fluid mb-3 mx-auto"
+            />
+            <h3>Nike Shoes</h3>
+            <p class="price">$49.99</p>
+            <button class="btn btn-primary mt-auto" type="button">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 p-3 ">
+            <img
+              src="images/smartwatch.jpg"
+              alt="Smart watch"
+              class="img-fluid mb-3 mx-auto"
+            />
+            <h3>Smart Watch</h3>
+            <p class="price">$89.99</p>
+            <button class="btn btn-primary mt-auto" type="button">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 p-3 ">
+            <img
+              src="images/smarttv.jpg"
+              alt="Smart Tv"
+              class="img-fluid mb-3 mx-auto"
+            />
+            <h3>Smart Tv</h3>
+            <p class="price">$59.99</p>
+            <button class="btn btn-primary mt-auto" type="button">
+              Add to Cart
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SIDEBAR & MORE PRODUCTS -->
+    <div class="container my-5">
+      <div class="row g-4">
+        <!-- Sidebar Filter Column -->
+        <aside class="col-12 col-md-4 col-lg-3 sidebar">
+          <div class="p-3 border rounded bg-light">
+            <h3>Categories</h3>
+            <ul class="list-unstyled">
+              <li>Electronics</li>
+              <li>Clothing</li>
+              <li>Footwear</li>
+              <li>Accessories</li>
+            </ul>
+
+            <h3 class="mt-4">Filter by Price</h3>
+            <ul class="list-unstyled">
+              <li>Under $25</li>
+              <li>$25 - $75</li>
+              <li>$75 - $150</li>
+              <li>$150+</li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Product Grid Column -->
+        <section class="col-12 col-md-8 col-lg-9">
+          <h2 class="mb-4">More Products</h2>
+          <div class="row g-4">
+            <article class="col-12 col-sm-6">
+              <div class="card h-100 p-3 ">
+                <img
+                  src="images/backpack.jpg"
+                  alt="Backpack"
+                  class="img-fluid mb-3 mx-auto"
+                />
+                <h3>Travel Backpack</h3>
+                <p class="price">$39.99</p>
+                <button class="btn btn-primary mt-auto" type="button">
+                  Add to Cart
+                </button>
+              </div>
+            </article>
+
+            <article class="col-12 col-sm-6">
+              <div class="card h-100 p-3 ">
+                <img
+                  src="images/sunglasses.jpg"
+                  alt="Sunglasses"
+                  class="img-fluid mb-3 mx-auto"
+                />
+                <h3>Sunglasses</h3>
+                <p class="price">$24.99</p>
+                <button class="btn btn-primary mt-auto" type="button">
+                  Add to Cart
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="site-footer" class="bg-dark text-white py-5 mt-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-4 footer-column">
+            <h4>About ShopEasy</h4>
+            <p>Your one-stop shop for electronics, clothing, and more.</p>
+          </div>
+
+          <div class="col-12 col-md-4 footer-column">
+            <h4>Customer Service</h4>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-white text-decoration-none"
+                  >Contact Us Today</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none">Returns</a>
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none"
+                  >Shipping Info</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-4 footer-column">
+            <h4>Follow Us</h4>
+            <p>Stay connected for the latest products and offers.</p>
+            <div class="social-icons fs-4 d-flex gap-3">
+              <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="text-white"><i class="bi bi-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="my-4 border-secondary" />
+
+        <div class="row">
+          <div class="col text-center footer-copy text-secondary">
+            &copy; 2026 ShopEasy
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
